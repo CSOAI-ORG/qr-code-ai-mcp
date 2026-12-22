@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "qr-code-ai-mcp"
-version = "1.0.7"
+version = "1.0.8"
 readme = "README.md"
 description = "Qr Code Ai tools for AI agents. Capabilities: generate qr data, decode qr data, create vcard qr. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+qr-code-ai-mcp = "server:main"
 qr_code_ai_mcp = "server:main"
