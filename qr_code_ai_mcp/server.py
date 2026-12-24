@@ -2,7 +2,7 @@
 QR Code AI MCP Server — QR code generation and data tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import base64
 import json
